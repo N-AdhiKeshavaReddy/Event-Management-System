@@ -350,7 +350,4 @@ public class EmailService {
         return baos.toByteArray();
     }
 
-
-
-
 }
